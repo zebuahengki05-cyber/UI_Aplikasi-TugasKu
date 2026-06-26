@@ -3,7 +3,7 @@ Nama  :Putra Hengki Trio Zebua
 Nim   :312410625                                      
 Kelas :I241E                                      
 ___
-1. Halaman Splash Screen
+1. Splash Screen
 
 <img width="269" height="263" alt="Cuplikan layar 2026-06-26 205643" src="https://github.com/user-attachments/assets/f223e43e-d562-4310-8555-0ce87b97c380" /> 
 
